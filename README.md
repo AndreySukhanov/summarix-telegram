@@ -18,6 +18,7 @@
 [![CI](https://github.com/AndreySukhanov/summarix-telegram/actions/workflows/ci.yml/badge.svg)](https://github.com/AndreySukhanov/summarix-telegram/actions/workflows/ci.yml)
 [![Python](https://img.shields.io/badge/Python-3.13-3776AB?logo=python&logoColor=white)](https://www.python.org/)
 [![PyPI](https://img.shields.io/pypi/v/summarix-telegram?color=3775A9&logo=pypi&logoColor=white)](https://pypi.org/project/summarix-telegram/)
+[![AndreySukhanov/summarix-telegram MCP server](https://glama.ai/mcp/servers/AndreySukhanov/summarix-telegram/badges/score.svg)](https://glama.ai/mcp/servers/AndreySukhanov/summarix-telegram)
 [![aiogram](https://img.shields.io/badge/aiogram-3-2CA5E0?logo=telegram&logoColor=white)](https://docs.aiogram.dev/)
 [![Telethon](https://img.shields.io/badge/Telethon-user%20account-26A5E4)](https://docs.telethon.dev/)
 [![LLM](https://img.shields.io/badge/LLM-any%20OpenAI--compatible%20API-6566F1)](#-quick-start)
