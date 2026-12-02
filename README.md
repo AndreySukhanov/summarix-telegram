@@ -256,6 +256,9 @@ It has its own Telegram session and its own channel list, and it only reads a re
 
 ### 🪟 The digest beside the chat (optional mod)
 
+[![reach](https://raw.githubusercontent.com/karanb192/awesome-claude-code-mods/main/badges/AndreySukhanov--summarix-telegram--summarix-panel-reach.svg)](https://mods.aidojo.si/mods/AndreySukhanov--summarix-telegram--summarix-panel/)
+[![validates](https://raw.githubusercontent.com/karanb192/awesome-claude-code-mods/main/badges/AndreySukhanov--summarix-telegram--summarix-panel-validates.svg)](https://mods.aidojo.si/mods/AndreySukhanov--summarix-telegram--summarix-panel/)
+
 On Claude Code 2.1.287 or later, one more install gives the digest a pane of its own:
 
 ```
